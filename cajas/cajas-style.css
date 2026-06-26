@@ -1,0 +1,81 @@
+
+        /* =======================================================
+           💥 EXPERIMENTO 1: EL RESET GLOBAL (Quitar y poner)
+           ======================================================= */
+        * {
+            /*box-sizing: border-box; /* Prueba comentar esta línea para ver el caos */
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            padding: 3rem; /* Espacio externo para no pegar todo al borde de la pantalla */
+        }
+
+        /* =======================================================
+           🏆 LA CAJA CONTENEDORA (El Logro Desbloqueado)
+           ======================================================= */
+        .tarjeta-logro {
+            background-color: #1e293b;
+            color: #ffffff;
+            
+            /* --- DIMENSIONES INTELIGENTES  --- */
+            width: 90%;          /* En pantallas chicas ocupa casi todo el ancho */
+            max-width: 450px;    /* En PC se frena en 450px para no estirarse feo */
+            min-height: 180px;   /* Si hay poco texto mide esto, si agregamos más, crece solo */
+           /* height: 180px; 
+            /* --- EL TRUCO DE CENTRADO CON MARGIN --- */
+            margin: 0  auto;      /* 0 arriba/abajo, auto a los costados = Centrado Perfecto */
+
+            /* --- RELLENO INTERNO (Atajo de 2 valores: Arriba/Abajo Izquierda/Derecha) --- */
+            padding: 25px 20px; 
+
+            /* --- BORDE EXTERIOR --- */
+            border: 4px solid #f59e0b; /* Color oro/amarillo */
+            border-radius: 12px;
+
+            /* --- MANEJO DE DESBORDAMIENTO --- */
+            overflow: hidden;    /* Si algo se quiere salir de las esquinas, lo recorta */
+        }
+
+        /* Elementos internos para probar Márgenes y Rellenos */
+        .tarjeta-logro h2 {
+            color: #f59e0b;
+            font-size: 1.5rem;
+            
+            /* --- EXPERIMENTO 2: COLAPSO DE MÁRGENES --- */
+            margin-bottom: 30px; /* Empuja al párrafo hacia abajo con 30px */
+        }
+
+        .tarjeta-logro p {
+            color: #94a3b8;
+            font-size: 1rem;
+            line-height: 1.5;
+
+            /* --- EXPERIMENTO 2: COLAPSO DE MÁRGENES --- */
+            margin-top: 20px;    /* ¿Se sumará 30 + 20 = 50px? ¡Alerta de spoiler: No! */
+            margin-bottom: 1.5rem;
+        }
+
+        /* El botón de recompensa */
+        .btn-recompensa {
+            background-color: #f59e0b;
+            color: #0f172a;
+            border: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            cursor: pointer;
+            border-radius: 6px;
+            width: 100%; /* Ocupa el 100% del ancho disponible del contenido de su padre */
+            
+            /* --- RELLENO INTERNO EN UNA SOLA LÍNEA --- */
+            padding: 12px; 
+        }
+
+        .btn-recompensa:hover {
+            background-color: #d97706;
+        }
+    
